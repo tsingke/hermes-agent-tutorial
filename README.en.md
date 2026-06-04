@@ -5,7 +5,7 @@
 > A systematic technical guide for researchers
 
 <p align="center">
-  <img src="assets/architecture-overview.svg" alt="Architecture Overview" width="85%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/architecture-overview.svg" alt="Architecture Overview" width="85%">
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ This tutorial systematically explains how **Hermes Agent** works and how it can 
 ### Dual-Engine Architecture
 
 <p align="center">
-  <img src="assets/dual-engine.svg" alt="Dual Engine Architecture" width="80%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/dual-engine.svg" alt="Dual Engine Architecture" width="80%">
 </p>
 
 The practical configuration powering this tutorial uses **Hermes Agent + DeepSeek V4** as the primary reasoning engine and **Claude Code + Anthropic** as the auxiliary coding engine. They share the filesystem and MCP service layer, working in parallel without blocking each other.
@@ -75,7 +75,7 @@ The practical configuration powering this tutorial uses **Hermes Agent + DeepSee
 ### 1. Conversation Loop
 
 <p align="center">
-  <img src="assets/conversation-loop.svg" alt="Conversation Loop" width="75%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/conversation-loop.svg" alt="Conversation Loop" width="75%">
 </p>
 
 The core mechanism:
