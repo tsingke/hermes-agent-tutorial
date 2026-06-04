@@ -5,7 +5,7 @@
 > 面向科研工作者的系统性技术指南
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/architecture-overview.svg" alt="架构总览" width="85%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/architecture-overview.svg?v=2" alt="架构总览" width="85%">
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 ### 双引擎架构
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/dual-engine.svg" alt="双引擎架构" width="80%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/dual-engine.svg?v=2" alt="双引擎架构" width="80%">
 </p>
 
 本教程对应的实际配置使用 **Hermes Agent + DeepSeek V4** 作为核心引擎，**Claude Code + Anthropic** 作为辅助编码引擎。两者通过共享文件系统和 MCP 服务协同工作，互不阻塞，可并行调度。
@@ -75,7 +75,7 @@
 ### 1. 对话循环
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/conversation-loop.svg" alt="对话循环" width="75%">
+  <img src="https://raw.githubusercontent.com/tsingke/hermes-agent-tutorial/main/assets/conversation-loop.svg?v=2" alt="对话循环" width="75%">
 </p>
 
 核心技术机制：
