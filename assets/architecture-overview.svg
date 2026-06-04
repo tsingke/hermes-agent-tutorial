@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="gpu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <linearGradient id="hermes" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="claude" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/><stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="tools" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b21b6"/><stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="mcp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9d174d"/><stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+    <linearGradient id="skills" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7a2e0e"/><stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrow-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+  </pattern>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">Hermes Agent 总体架构</text>
+  <text x="450" y="52" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Hermes Agent Overall Architecture</text>
+
+  <!-- ============ Core Layer: Conversation Loop ============ -->
+  <rect x="30" y="65" width="840" height="95" rx="8" fill="rgba(14, 116, 144, 0.1)" stroke="#22d3ee" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- 1. User Input -->
+  <rect x="55" y="82" width="140" height="60" rx="8" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="125" y="106" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">👤 用户输入</text>
+  <text x="125" y="122" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">User Input</text>
+
+  <line x1="195" y1="112" x2="240" y2="112" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 2. LLM Reasoning -->
+  <rect x="245" y="82" width="140" height="60" rx="8" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="315" y="106" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">🧠 LLM 推理</text>
+  <text x="315" y="122" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">LLM Reasoning</text>
+
+  <line x1="385" y1="112" x2="430" y2="112" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 3. Tool Dispatch -->
+  <rect x="435" y="82" width="140" height="60" rx="8" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="505" y="106" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">🔧 工具分发</text>
+  <text x="505" y="122" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Tool Dispatch</text>
+
+  <line x1="575" y1="112" x2="620" y2="112" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- 4. Execute & Return -->
+  <rect x="625" y="82" width="140" height="60" rx="8" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="695" y="106" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">⚡ 执行并返回</text>
+  <text x="695" y="122" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Execute & Return</text>
+
+  <!-- Loopback arrow -->
+  <path d="M 765 142 L 765 155 L 125 155 L 125 142" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrow-cyan)" opacity="0.7"/>
+  <text x="450" y="150" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">循环直到生成最终回复 | Loop until final response</text>
+
+  <!-- Section label -->
+  <text x="35" y="62" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">⭕ 对话循环 Core Loop</text>
+
+  <!-- ============ Tool System Layer ============ -->
+  <rect x="30" y="170" width="840" height="130" rx="8" fill="rgba(91, 33, 182, 0.08)" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="35" y="167" fill="#a78bfa" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">🛠 工具系统 Tool System</text>
+
+  <!-- Tool boxes -->
+  <rect x="55" y="187" width="185" height="45" rx="6" fill="rgba(91, 33, 182, 0.15)" stroke="#a78bfa" stroke-width="1" filter="url(#shadow)"/>
+  <text x="147" y="207" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10">📄 文件操作 · 💻 终端</text>
+  <text x="147" y="221" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">File / Terminal / Code Exec</text>
+
+  <rect x="255" y="187" width="185" height="45" rx="6" fill="rgba(91, 33, 182, 0.15)" stroke="#a78bfa" stroke-width="1" filter="url(#shadow)"/>
+  <text x="347" y="207" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10">🌐 检索 · 🔍 记忆</text>
+  <text x="347" y="221" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Web Search / Memory / Session</text>
+
+  <rect x="455" y="187" width="185" height="45" rx="6" fill="rgba(91, 33, 182, 0.15)" stroke="#a78bfa" stroke-width="1" filter="url(#shadow)"/>
+  <text x="547" y="207" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10">🤖 子代理 · ⏰ 定时</text>
+  <text x="547" y="221" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Delegation / Cron Job</text>
+
+  <rect x="655" y="187" width="185" height="45" rx="6" fill="rgba(91, 33, 182, 0.15)" stroke="#a78bfa" stroke-width="1" filter="url(#shadow)"/>
+  <text x="747" y="207" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10">🎨 创作 · 👁 视觉</text>
+  <text x="747" y="221" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Image / TTS / Vision</text>
+
+  <!-- MCP bridge -->
+  <line x1="147" y1="232" x2="147" y2="250" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrow-violet)"/>
+  <rect x="55" y="252" width="185" height="36" rx="6" fill="rgba(157, 23, 77, 0.15)" stroke="#be185d" stroke-width="1" filter="url(#shadow)"/>
+  <text x="147" y="268" text-anchor="middle" fill="#fbcfe8" font-family="system-ui, sans-serif" font-size="9">🔗 MCP 外部服务</text>
+  <text x="147" y="280" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="7">Zotero / DB / Playwright</text>
+
+  <line x1="347" y1="232" x2="347" y2="250" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3,2" marker-end="url(#arrow-violet)"/>
+  <rect x="255" y="252" width="185" height="36" rx="6" fill="rgba(30, 64, 175, 0.15)" stroke="#60a5fa" stroke-width="1" filter="url(#shadow)"/>
+  <text x="347" y="268" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, sans-serif" font-size="9">⚙ Claude Code 引擎</text>
+  <text x="347" y="280" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="7">复杂编码 / 重构 / PR</text>
+
+  <!-- ============ Model Providers ============ -->
+  <rect x="30" y="312" width="840" height="95" rx="8" fill="rgba(6, 78, 59, 0.08)" stroke="#34d399" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="35" y="309" fill="#34d399" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">🧩 模型提供商 Model Providers</text>
+
+  <rect x="55" y="327" width="250" height="65" rx="8" fill="rgba(6, 78, 59, 0.15)" stroke="#34d399" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="180" y="350" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">🔮 DeepSeek V4</text>
+  <text x="180" y="366" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9">主要推理引擎 · 规划 · 分析</text>
+  <text x="180" y="380" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="8">Primary: Reasoning, Planning, Analysis</text>
+
+  <rect x="330" y="327" width="250" height="65" rx="8" fill="rgba(6, 78, 59, 0.15)" stroke="#34d399" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="455" y="350" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">🤖 Claude Code</text>
+  <text x="455" y="366" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9">辅助引擎 · 复杂编码 · 重构</text>
+  <text x="455" y="380" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="8">Auxiliary: Coding, Refactoring</text>
+
+  <rect x="605" y="327" width="235" height="65" rx="8" fill="rgba(6, 78, 59, 0.15)" stroke="#34d399" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="722" y="350" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">🔌 20+ 提供商</text>
+  <text x="722" y="366" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9">OpenRouter / OpenAI / 更多</text>
+  <text x="722" y="380" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="8">OpenRouter / OpenAI / More</text>
+
+  <!-- ============ Persistence Layer ============ -->
+  <rect x="30" y="418" width="840" height="90" rx="8" fill="rgba(120, 53, 15, 0.08)" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="35" y="415" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">💾 持久化层 Persistence</text>
+
+  <rect x="55" y="433" width="190" height="60" rx="8" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow)"/>
+  <text x="150" y="457" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">📝 技能系统 Skills</text>
+  <text x="150" y="473" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">80+ 可复用过程知识</text>
+  <text x="150" y="485" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="7">Reusable procedural knowledge</text>
+
+  <rect x="260" y="433" width="190" height="60" rx="8" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow)"/>
+  <text x="355" y="457" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">🧠 持久记忆 Memory</text>
+  <text x="355" y="473" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">跨会话用户偏好</text>
+  <text x="355" y="485" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="7">Cross-session user context</text>
+
+  <rect x="465" y="433" width="190" height="60" rx="8" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow)"/>
+  <text x="560" y="457" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">📂 会话历史 Sessions</text>
+  <text x="560" y="473" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">SQLite + FTS5 全文检索</text>
+  <text x="560" y="485" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="7">Full-text searchable history</text>
+
+  <rect x="670" y="433" width="170" height="60" rx="8" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow)"/>
+  <text x="755" y="457" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">⚙ 配置文件</text>
+  <text x="755" y="473" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Config + .env</text>
+
+  <!-- ============ User Environment ============ -->
+  <rect x="30" y="518" width="840" height="88" rx="8" fill="rgba(136, 19, 55, 0.08)" stroke="#fb7185" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="35" y="515" fill="#fb7185" font-family="system-ui, sans-serif" font-size="8" opacity="0.7">🖥 运行环境 Environment</text>
+
+  <rect x="55" y="532" width="170" height="60" rx="8" fill="rgba(136, 19, 55, 0.1)" stroke="#fb7185" stroke-width="1" filter="url(#shadow)"/>
+  <text x="140" y="556" text-anchor="middle" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11">🍎 macOS</text>
+  <text x="140" y="572" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Apple Silicon</text>
+
+  <rect x="240" y="532" width="170" height="60" rx="8" fill="rgba(136, 19, 55, 0.1)" stroke="#fb7185" stroke-width="1" filter="url(#shadow)"/>
+  <text x="325" y="556" text-anchor="middle" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11">📚 Zotero</text>
+  <text x="325" y="572" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">文献管理</text>
+
+  <rect x="425" y="532" width="170" height="60" rx="8" fill="rgba(136, 19, 55, 0.1)" stroke="#fb7185" stroke-width="1" filter="url(#shadow)"/>
+  <text x="510" y="556" text-anchor="middle" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11">📔 Obsidian</text>
+  <text x="510" y="572" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">知识笔记</text>
+
+  <rect x="610" y="532" width="230" height="60" rx="8" fill="rgba(136, 19, 55, 0.1)" stroke="#fb7185" stroke-width="1" filter="url(#shadow)"/>
+  <text x="725" y="556" text-anchor="middle" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11">🐙 GitHub</text>
+  <text x="725" y="572" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">代码托管 @tsingke</text>
+
+  <!-- Connection lines: Tools → Models -->
+  <line x1="505" y1="300" x2="505" y2="312" stroke="#34d399" stroke-width="1" opacity="0.5" marker-end="url(#arrow-emerald)"/>
+  <line x1="180" y1="300" x2="180" y2="312" stroke="#34d399" stroke-width="1" opacity="0.5" marker-end="url(#arrow-emerald)"/>
+  <line x1="722" y1="300" x2="722" y2="312" stroke="#34d399" stroke-width="1" opacity="0.5" marker-end="url(#arrow-emerald)"/>
+
+  <!-- Connection lines: Models → Core loop -->
+  <path d="M 180 392 L 180 405 L 315 405 L 315 395" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.4"/>
+  <path d="M 455 392 L 455 405" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.4"/>
+
+  <!-- Connection lines: Core → Persistence -->
+  <line x1="315" y1="160" x2="315" y2="170" stroke="#fbbf24" stroke-width="1" opacity="0.3"/>
+  <line x1="505" y1="160" x2="505" y2="170" stroke="#fbbf24" stroke-width="1" opacity="0.3"/>
+
+  <text x="450" y="608" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="8">双引擎架构 · Hermes Agent (DeepSeek) + Claude Code (Anthropic) · 共享 MCP 基础设施</text>
+</svg>

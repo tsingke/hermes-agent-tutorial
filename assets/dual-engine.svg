@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c1d95"/><stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="shadow2">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arr-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-em" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <pattern id="grid2" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#grid2)"/>
+
+  <text x="400" y="35" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">双引擎协作架构</text>
+  <text x="400" y="52" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="10">Dual-Engine Collaboration Architecture</text>
+
+  <!-- ============ Left: User ============ -->
+  <rect x="50" y="100" width="160" height="70" rx="35" fill="url(#g3)" filter="url(#shadow2)"/>
+  <text x="130" y="130" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="16">👤 你</text>
+  <text x="130" y="150" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10">教授 · 研究者</text>
+
+  <!-- Arrow from user to both engines -->
+  <path d="M 210 115 L 260 115" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr-cy)" stroke-dasharray="5,3"/>
+  <path d="M 210 155 L 260 155" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr-em)" stroke-dasharray="5,3"/>
+
+  <!-- ============ Center-Left: Hermes Agent ============ -->
+  <rect x="270" y="75" width="220" height="200" rx="12" fill="rgba(12, 74, 110, 0.25)" stroke="#22d3ee" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="280" y="85" width="200" height="30" rx="6" fill="rgba(8, 51, 68, 0.6)" stroke="#22d3ee" stroke-width="1"/>
+  <text x="380" y="103" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">🌀 Hermes Agent</text>
+
+  <rect x="280" y="122" width="200" height="35" rx="5" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="380" y="140" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">🧠 DeepSeek V4 Flash</text>
+  <text x="380" y="152" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">推理 · 规划 · 分析</text>
+
+  <rect x="280" y="163" width="200" height="35" rx="5" fill="rgba(91, 33, 182, 0.2)" stroke="#a78bfa" stroke-width="0.8"/>
+  <text x="380" y="181" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">🛠 25+ 工具系统</text>
+  <text x="380" y="193" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">终端 · 文件 · 子代理 · MCP</text>
+
+  <rect x="280" y="204" width="200" height="35" rx="5" fill="rgba(120, 53, 15, 0.2)" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="380" y="222" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">📚 技能 + 记忆系统</text>
+  <text x="380" y="234" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">80+ Skills · 跨会话记忆</text>
+
+  <rect x="280" y="245" width="200" height="25" rx="5" fill="rgba(157, 23, 77, 0.2)" stroke="#be185d" stroke-width="0.8"/>
+  <text x="380" y="261" text-anchor="middle" fill="#fbcfe8" font-family="system-ui, sans-serif" font-size="9">🔗 5 个 MCP 外部服务</text>
+
+  <!-- ============ Center-Right: Claude Code ============ -->
+  <rect x="520" y="75" width="220" height="200" rx="12" fill="rgba(6, 78, 59, 0.25)" stroke="#34d399" stroke-width="2" filter="url(#shadow2)"/>
+  <rect x="530" y="85" width="200" height="30" rx="6" fill="rgba(6, 78, 59, 0.6)" stroke="#34d399" stroke-width="1"/>
+  <text x="630" y="103" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">🤖 Claude Code</text>
+
+  <rect x="530" y="122" width="200" height="35" rx="5" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="0.8"/>
+  <text x="630" y="140" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">🧠 Claude Sonnet/Opus</text>
+  <text x="630" y="152" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">Anthropic 计费</text>
+
+  <rect x="530" y="163" width="200" height="55" rx="5" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="0.8"/>
+  <text x="630" y="181" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="10">⚡ 复杂编码执行</text>
+  <text x="630" y="196" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">代码重构 · 多文件修改</text>
+  <text x="630" y="211" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">PR Review · Git 操作</text>
+
+  <rect x="530" y="225" width="200" height="45" rx="5" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="0.8"/>
+  <text x="630" y="243" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="10">📋 共享 Skills + MCP</text>
+  <text x="630" y="257" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">80+ Skills · 5 MCP Services</text>
+
+  <!-- Arrow between engines -->
+  <path d="M 490 175 L 520 175" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+  <text x="505" y="170" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="7">delegate_task</text>
+
+  <!-- ============ Bottom: Shared Infrastructure ============ -->
+  <rect x="50" y="310" width="700" height="120" rx="10" fill="rgba(120, 53, 15, 0.08)" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="400" y="305" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="9">共享基础设施 Shared Infrastructure</text>
+
+  <!-- Shared boxes -->
+  <rect x="70" y="325" width="155" height="50" rx="6" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow2)"/>
+  <text x="147" y="345" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11">🔬 Zotero 文献</text>
+  <text x="147" y="360" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">55 个 MCP 工具</text>
+
+  <rect x="240" y="325" width="155" height="50" rx="6" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow2)"/>
+  <text x="317" y="345" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11">🗄 数据库</text>
+  <text x="317" y="360" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">10 个 MCP 工具</text>
+
+  <rect x="410" y="325" width="155" height="50" rx="6" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow2)"/>
+  <text x="487" y="345" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11">🌐 Playwright</text>
+  <text x="487" y="360" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">23 个 MCP 工具</text>
+
+  <rect x="580" y="325" width="155" height="50" rx="6" fill="rgba(120, 53, 15, 0.15)" stroke="#fbbf24" stroke-width="1" filter="url(#shadow2)"/>
+  <text x="657" y="345" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="11">💻 Desktop</text>
+  <text x="657" y="360" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8">26 个 MCP 工具</text>
+
+  <!-- Connection lines from shared to engines -->
+  <line x1="147" y1="310" x2="147" y2="290" stroke="#fbbf24" stroke-width="1" opacity="0.5" stroke-dasharray="3,2"/>
+  <line x1="317" y1="310" x2="317" y2="290" stroke="#fbbf24" stroke-width="1" opacity="0.5" stroke-dasharray="3,2"/>
+  <line x1="487" y1="310" x2="487" y2="290" stroke="#fbbf24" stroke-width="1" opacity="0.5" stroke-dasharray="3,2"/>
+  <line x1="657" y1="310" x2="657" y2="290" stroke="#fbbf24" stroke-width="1" opacity="0.5" stroke-dasharray="3,2"/>
+
+  <!-- Bottom: workflow examples -->
+  <rect x="50" y="445" width="700" height="42" rx="8" fill="rgba(136, 19, 55, 0.08)" stroke="none"/>
+  <text x="400" y="460" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9">典型工作流：论文写作 · 代码重构 · 文献分析 · 教学备课 · 项目维护</text>
+  <text x="400" y="475" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="8">Typical: Paper Writing · Code Refactoring · Literature Analysis · Teaching · Project Maintenance</text>
+</svg>
